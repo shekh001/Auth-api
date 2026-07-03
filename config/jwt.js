@@ -12,7 +12,6 @@ const generateAccessToken = (user) => {
 // Generate longer-lived refresh token
 const generateRefreshToken = (user) => {
 
-  console.log(process.env.JWT_REFRESH_SECRET)
   return jwt.sign(
     { id: user._id, tokenVersion: user.tokenVersion },
     process.env.JWT_REFRESH_SECRET,
